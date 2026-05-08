@@ -2,9 +2,8 @@
 
 **Disciplina:** Projeto de Sistemas Operacionais  
 **Curso:** Ciencia da Computacao - UNIFOR  
-**Aluno 1:** Vitor Vargas  
-**Aluno 2:** Nome do colega  
-**Link do GitHub:** `COLE_AQUI_O_LINK_DO_REPOSITORIO`
+**Aluno 1:** Vitor Vargas
+[Link do GitHub](https://github.com/VitorVVC/SimuladorAlgoritmos)
 
 ## 1. Descricao do projeto
 
